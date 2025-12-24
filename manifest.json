@@ -1,0 +1,13 @@
+{
+    "id": "noctalia-launcher-rbw-plugin",
+    "name": "Noctalia launcher RBW plugin",
+    "version": "1.0.0",
+    "minNoctaliaVersion": "3.6.0",
+    "author": "Jan Valiska <janko@valiska.sk>",
+    "license": "MIT",
+    "repository": "https://github.com/JanValiska/noctalia-launcher-rbw-plugin",
+    "description": "RBW Bitwarden/Valutwarden client plugin for Noctalia launcher",
+    "entryPoints": {
+        "main": "Main.qml"
+    }
+}
